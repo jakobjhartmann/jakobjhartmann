@@ -7,7 +7,7 @@ I build my own software with AI coding agents. I decide what the product should 
 ### What I've built
 
 - **TwoOfUs: Together**: I'm in a long-distance relationship, so I built an iOS app to make it a little easier. It's live on the App Store. [Website](https://jakobjhartmann.github.io/twoofus.app/en/)
-- **Ocean**: a local AI co-worker for Mac and iPhone with its own knowledge base. Nothing leaves the device unless the user switches on a cloud model.
+- **Ocean**: a local AI co-worker for Mac and iPhone with its own knowledge base. Nothing leaves the device unless the user switches on a cloud model. [Video](https://youtu.be/VzGVMc2Hfig)
 - **StudyPlanner**: a degree planner that knows the exam regulations.
 - **[apple-calendar-jxa-mcp](https://github.com/jakobjhartmann/apple-calendar-jxa-mcp)** and **[apple-mail-jxa-mcp](https://github.com/jakobjhartmann/apple-mail-jxa-mcp)**: small open-source servers that give AI assistants access to Apple Calendar and Apple Mail on macOS.
 
